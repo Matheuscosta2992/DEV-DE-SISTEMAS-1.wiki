@@ -30,6 +30,6 @@ Descreva quais recursos a equipe dispõe para este desenvolvimento:
 
   8. Avalie os riscos: Os riscos na implementação deste sistema empresarial serão riscos menores, porém complexos. Com este “software” empresarial funcionários não     precisarão responder perguntas primárias, não terão que conferir estoque ou outras informações importantes de forma manual, pois o próprio sistema fará isso. Com essas funcionálidades há grandes chances de clientes quererem uma resposta mais elaborada ou até mesmo o sistema dentro deste software não entender o assunto que o cliente quer tratar e se desvincular da pergunta inicial do cliente, fazendo com que haja uma decepção com a empresa por parte do cliente.
 
-           Canvas para resumir a demanda: 2023-02-22 (5)
+Canvas para resumir a demanda: ![2023-02-22 (5)](https://user-images.githubusercontent.com/110911027/220732473-d3bd51bf-4a0a-4810-9676-d7f9bed253a7.png)
 
-Diagra de caso de uso:Diagrama de caso de uso
+Diagra de caso de uso:![Diagrama de caso de uso](https://user-images.githubusercontent.com/110911027/224557702-52edd247-b000-4410-b786-fae914f9a739.png)
