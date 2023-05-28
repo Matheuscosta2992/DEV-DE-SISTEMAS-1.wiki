@@ -72,4 +72,7 @@ Diagrama de Classe de Projeto:
 Diagrama de Sequencia Inicial: 
 ![DiagramaDeSequenciaInicial](https://github.com/Matheuscosta2992/DEV-DE-SISTEMAS-1/assets/110911027/722b35b6-7442-44f3-8fda-e21a0ff968b3)
 
+Diagrama de Sequencia Detalhado: 
+![Diagrama Detalhado](https://github.com/Matheuscosta2992/DEV-DE-SISTEMAS-1/assets/110911027/31fff2eb-e9cd-4cc4-805f-1ce63a08782b)
+
  
