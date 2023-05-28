@@ -69,4 +69,7 @@ Expecificações de caso de uso:![expecificações de casos de uso](https://user
 Diagrama de Classe de Projeto:
  ![sequencia_detalhado](https://user-images.githubusercontent.com/106284190/204622336-f2df51e7-995b-4c1f-9313-28a59041901a.png)
 
+Diagrama de Sequencia Inicial: 
+![DiagramaDeSequenciaInicial](https://github.com/Matheuscosta2992/DEV-DE-SISTEMAS-1/assets/110911027/722b35b6-7442-44f3-8fda-e21a0ff968b3)
+
  
