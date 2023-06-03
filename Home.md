@@ -76,3 +76,5 @@ Diagrama de Sequencia Detalhado:
 ![Diagrama Detalhado](https://github.com/Matheuscosta2992/DEV-DE-SISTEMAS-1/assets/110911027/31fff2eb-e9cd-4cc4-805f-1ce63a08782b)
 
  
+Diagrama de classe do projeto:
+![Diagrama D CLASSE](https://github.com/Matheuscosta2992/DEV-DE-SISTEMAS-1/assets/110911027/822c9850-f183-488f-92ab-8c4bdaf88d72)
